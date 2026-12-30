@@ -1,0 +1,29 @@
+{
+    "LR": {
+        "Preprocessing": "MinMax",
+        "Weighted": true,
+        "Best_Params": {
+            "regParam": 0.001,
+            "elasticNetParam": 0.5
+        },
+        "Threshold": 0.85
+    },
+    "CART": {
+        "Preprocessing": "Original",
+        "Weighted": false,
+        "Best_Params": {
+            "maxDepth": 8,
+            "maxBins": 64
+        },
+        "Threshold": 0.25
+    },
+    "RF": {
+        "Preprocessing": "Standard",
+        "Weighted": true,
+        "Best_Params": {
+            "numTrees": 40,
+            "maxDepth": 8
+        },
+        "Threshold": 0.9
+    }
+}

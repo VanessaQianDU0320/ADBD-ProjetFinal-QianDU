@@ -1,0 +1,17 @@
+# Présentation
+PPT/
+
+# Rapport : conserver uniquement le PDF final
+reports/*
+!reports/rapport.pdf
+
+# Données volumineuses
+data/raw/
+data/processed/
+
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
