@@ -1,7 +1,7 @@
 # Détection de fraudes financières avec PySpark
 
 **Auteur :** Qian DU — Master 2 Big Data, Université Paris 8  
-**Cours :** Algorithmes pour le Big Data
+**Cours :** Algorithmique distribuée pour le big data
 
 ## 1. Objectif
 
